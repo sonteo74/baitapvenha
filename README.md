@@ -9,7 +9,7 @@ Quy đổi & thống kê tự động:
 Quy đổi điểm hệ 10 (làm tròn 1 chữ số thập phân) sang điểm chữ và điểm hệ 4.
 Tính điểm cao nhất, thấp nhất, điểm trung bình hệ 10 và GPA hệ 4.0 (giả định các môn có cùng số tín chỉ).
 Xếp loại học lực và đưa ra kết luận đạt/chưa đạt cuối cùng (kèm số môn điểm `F` cần học lại).
-2. Bảng quy đổi thang điểm (9 bậc – ĐH Phenikaa)
+2. Bảng quy đổi thang điểm (9 bậc)
 Điểm hệ 10	Điểm chữ	Điểm hệ 4	Xếp loại theo GPA (hệ 4.0)
 `9.0 – 10.0`	`A+`	`4.0`	`3.60 – 4.00`: Xuất sắc
 `8.5 – 8.9`	`A`	`3.7`	`3.20 – cận 3.60`: Giỏi
