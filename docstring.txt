@@ -1,0 +1,103 @@
+TỔNG HỢP DOCSTRING TOÀN BỘ 9 HÀM
+================================
+
+1. nhap_va_loc_diem.py -> nhap_va_loc_diem()
+--------------------------------------------
+"""Nhập liên tục các điểm hệ 10 từ bàn phím, kiểm tra hợp lệ theo từng dòng.
+
+Returns:
+    list[float]: Danh sách toàn bộ điểm hợp lệ trong đoạn [0.0, 10.0].
+"""
+
+
+2. quy_doi_diem.py -> quy_doi_diem(diem)
+----------------------------------------
+"""Quy đổi điểm hệ 10 (làm tròn 1 chữ số thập phân) sang (điểm chữ, điểm hệ 4).
+
+Args:
+    diem (float): Điểm hệ 10 cần quy đổi.
+
+Returns:
+    tuple[str, float]: Cặp giá trị (điểm chữ, điểm hệ 4).
+"""
+
+
+3. tinh_diem_chu.py -> tinh_diem_chu(diem)
+------------------------------------------
+"""Trả về điểm chữ tương ứng với điểm hệ 10.
+
+Args:
+    diem (float): Điểm hệ 10.
+
+Returns:
+    str: Điểm chữ (A+, A, B+, B, C+, C, D+, D hoặc F).
+"""
+
+
+4. tinh_diem_he_4.py -> tinh_diem_he_4(diem)
+--------------------------------------------
+"""Trả về điểm số hệ 4 tương ứng với điểm hệ 10.
+
+Args:
+    diem (float): Điểm hệ 10.
+
+Returns:
+    float: Điểm hệ 4.0 tương ứng.
+"""
+
+
+5. tinh_gpa.py -> tinh_gpa(danh_sach_diem)
+------------------------------------------
+"""Tính GPA hệ 4.0 (giả định các môn có cùng số tín chỉ).
+
+Args:
+    danh_sach_diem (list[float]): Danh sách điểm hệ 10.
+
+Returns:
+    float: Giá trị GPA làm tròn 2 chữ số thập phân.
+"""
+
+
+6. xep_loai_hoc_luc.py -> xep_loai_hoc_luc(gpa)
+-----------------------------------------------
+"""Xếp loại học lực sinh viên dựa trên GPA thang 4.0.
+
+Args:
+    gpa (float): Điểm trung bình tích lũy hệ 4.0.
+
+Returns:
+    str: Mức xếp loại học lực.
+"""
+
+
+7. tinh_thong_ke_diem.py -> tinh_thong_ke_diem(danh_sach_diem)
+--------------------------------------------------------------
+"""Tính thống kê điểm số hệ 10, danh sách điểm chữ và điểm hệ 4 từng môn.
+
+Args:
+    danh_sach_diem (list[float]): Danh sách điểm hợp lệ hệ 10.
+
+Returns:
+    dict: Từ điển chứa các chỉ số thống kê và danh sách điểm đã quy đổi.
+"""
+
+
+8. tong_hop_ket_qua.py -> tong_hop_ket_qua(danh_sach_diem)
+----------------------------------------------------------
+"""Tổng hợp toàn bộ điểm số, điểm chữ, GPA, xếp loại và kết quả cuối cùng.
+
+Args:
+    danh_sach_diem (list[float]): Danh sách điểm hợp lệ hệ 10.
+
+Returns:
+    dict: Báo cáo tổng hợp kết quả học tập.
+"""
+
+
+9. hien_thi_ket_qua.py -> hien_thi_ket_qua(ket_qua)
+---------------------------------------------------
+"""In báo cáo kết quả học tập ra màn hình theo định dạng bảng dễ đọc.
+
+Args:
+    ket_qua (dict): Kết quả tổng hợp từ hàm tong_hop_ket_qua().
+"""
