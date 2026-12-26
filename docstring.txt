@@ -1,6 +1,3 @@
-TỔNG HỢP DOCSTRING TOÀN BỘ 9 HÀM
-================================
-
 1. nhap_va_loc_diem.py -> nhap_va_loc_diem()
 --------------------------------------------
 """Nhập liên tục các điểm hệ 10 từ bàn phím, kiểm tra hợp lệ theo từng dòng.
