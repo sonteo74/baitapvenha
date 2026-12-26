@@ -18,3 +18,4 @@ Chương trình Python cho phép người dùng nhập danh sách điểm thi li
 
 ```bash
 python p2.py
+.
