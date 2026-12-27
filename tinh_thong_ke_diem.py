@@ -20,3 +20,4 @@ def tinh_thong_ke_diem(danh_sach_diem):
         "thap_nhat": min(diem_lam_tron),
         "diem_tb_he_10": round(sum(diem_lam_tron) / len(diem_lam_tron), 2),
     }
+    
