@@ -34,3 +34,4 @@ def hien_thi_ket_qua(ket_qua):
     print(f"{'Kết quả cuối cùng':<23}: {ket_qua['ket_qua_cuoi_cung']}")
     print("=" * 50)
     print("Lưu ý: GPA giả định các môn có cùng số tín chỉ.")
+
