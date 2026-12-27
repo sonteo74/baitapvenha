@@ -1,21 +1,44 @@
-# Exam Score Filter (`p2.py`)
+# Nhóm Module Thống kê, Tổng hợp & Hiển thị Kết quả
 
-Chương trình Python cho phép người dùng nhập danh sách điểm thi liên tục từ bàn phím, tự động lọc/kiểm tra tính hợp lệ của dữ liệu và trả về các thống kê cơ bản.
+Tập hợp 5 module Python xử lý nghiệp vụ ở tầng cao hơn: tính GPA, xếp loại học lực, thống kê điểm số, tổng hợp báo cáo và in bảng kết quả cuối cùng ra màn hình.
 
-## 1. Tính năng chính
-* **Nhập liệu linh hoạt:** Hỗ trợ nhập một hoặc nhiều điểm cùng lúc trên một dòng (cách nhau bởi dấu cách).
-* **Kiểm tra dữ liệu hợp lệ (Validation):**
-  * Chỉ chấp nhận các số thực trong thang điểm từ `0` đến `10`.
-  * Nếu trên dòng nhập có bất kỳ điểm nào nằm ngoài khoảng `[0, 10]`, chương trình sẽ cảnh báo và bỏ qua toàn bộ dòng nhập đó để đảm bảo tính chính xác.
-  * Bắt lỗi `ValueError` nếu người dùng nhập chữ hoặc ký tự không phải số (trừ từ khóa thoát).
-* **Điều khiển thoát chương trình:** Nhập `exit` (không phân biệt chữ hoa/chữ thường) để dừng nhập và xem kết quả thống kê.
-* **Thống kê tự động:** Trả về kết quả dưới dạng `dict` gồm:
-  * Nếu không có điểm hợp lệ nào: `{"status": "empty", "count": 0}`.
-  * Nếu có điểm hợp lệ: `status`, `count` (số lượng điểm), `highest` (điểm cao nhất), `lowest` (điểm thấp nhất), `average` (điểm trung bình làm tròn 2 chữ số thập phân).
+## 1. Danh sách file & Chức năng
 
-## 2. Cách chạy chương trình
-Đảm bảo máy đã cài đặt **Python 3.x**, mở terminal tại thư mục chứa file và chạy lệnh:
+| STT | File | Hàm chính | Mô tả |
+| :-: | :--- | :--- | :--- |
+| 1 | `tinh_gpa` | `tinh_gpa(danh_sach_diem)` | Tính GPA hệ 4.0 (trung bình cộng điểm hệ 4, làm tròn 2 chữ số thập phân; giả định các môn cùng số tín chỉ). |
+| 2 | `xep_loai_hoc_luc` | `xep_loai_hoc_luc(gpa)` | Xếp loại học lực sinh viên dựa trên GPA thang 4.0. |
+| 3 | `tinh_thong_ke_diem` | `tinh_thong_ke_diem(danh_sach_diem)` | Trả về `dict` thống kê gồm số môn, danh sách điểm hệ 10, điểm chữ, hệ 4, điểm cao nhất, thấp nhất và trung bình hệ 10. |
+| 4 | `tong_hop_ket_qua` | `tong_hop_ket_qua(danh_sach_diem)` | Kết hợp các hàm thống kê, GPA, xếp loại và đếm số môn đạt/trượt để đưa ra kết luận cuối cùng. |
+| 5 | `hien_thi_ket_qua` | `hien_thi_ket_qua(ket_qua)` | In bảng báo cáo học tập ra Terminal; chứa khối `if __name__ == "__main__":` làm điểm khởi chạy toàn chương trình. |
+
+## 2. Thang xếp loại học lực (hệ 4.0)
+
+* **Xuất sắc:** `GPA >= 3.6`
+* **Giỏi:** `3.2 <= GPA < 3.6`
+* **Khá:** `2.5 <= GPA < 3.2`
+* **Trung bình:** `2.0 <= GPA < 2.5`
+* **Yếu:** `1.0 <= GPA < 2.0`
+* **Kém:** `GPA < 1.0`
+
+## 3. Luồng phụ thuộc (Dependencies)
+
+```text
+hien_thi_ket_qua
+ ├── nhap_va_loc_diem (nhóm 1)
+ └── tong_hop_ket_qua
+      ├── tinh_thong_ke_diem
+      │    ├── tinh_diem_chu (nhóm 1)
+      │    └── tinh_diem_he_4 (nhóm 1)
+      ├── tinh_gpa
+      │    └── tinh_diem_he_4 (nhóm 1)
+      └── xep_loai_hoc_luc
+```
+
+## 4. Cách chạy chương trình
+
+Đảm bảo cả **9 file** nằm trong cùng một thư mục, mở Terminal tại thư mục đó và chạy:
 
 ```bash
-python p2.py
-.
+python hien_thi_ket_qua
+```
